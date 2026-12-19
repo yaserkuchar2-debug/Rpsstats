@@ -2,9 +2,9 @@
 	"schemaVersion": 1,
 	"id": "rpsstats",
 	"version": "${version}",
-	"name": "RPS Stats",
-	"description": "Tracks Rock Paper Scissors results from chat and shows each player's win rate when you hover over their name in the menu. Client-only.",
-	"authors": ["You"],
+	"name": "kurdo-RPS Stats",
+	"description": "  rps stats worked only in kurdosmp.net.",
+	"authors": ["DrKurdo"],
 	"license": "MIT",
 	"environment": "client",
 	"entrypoints": {
