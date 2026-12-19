@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "rpsstats",
+	"version": "${version}",
+	"name": "RPS Stats",
+	"description": "Tracks Rock Paper Scissors results from chat and shows each player's win rate when you hover over their name in the menu. Client-only.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.rpsstats.RpsStatsClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
